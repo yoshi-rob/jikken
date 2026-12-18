@@ -46,62 +46,36 @@
       </h1>
       <h2>中間課題1</h2>
       <p>
-        まっすぐでなく、所々に10センチメートル以下の隙間がある、約5メートルの壁に沿って走行する
+        まっすぐでなく、所々に10 cm以下の隙間がある、約5 mの壁に沿って走行する
       </p>
       <!-- <p>コースの例：
         <img src="common/img/intermediate-task-1.png" />
     </p> -->
       <div class="figure">
-        <img src="common/img/intermediate-task-1.png" />コースの例
+        <img src="common/img/intermediate-task-1.png" />図1　コースの例
       </div>
       <ul>
         <li>
-          スタート位置と初期角度はTAが指定する。ただし、初期角度は壁に向かって±45度の範囲とする。
+          スタート位置と初期角度はTAが指定する。ただし、初期角度は壁に向かって±45度の範囲とする
         </li>
         <li>
-          壁は、幅約45センチメートルの板で作成され、鈍角のみで構成されているものとする。
+          壁は、幅約45 cmの板で作成され、鈍角のみで構成されているものとする
         </li>
       </ul>
-
-      <div class="source_code">
-        <pre>
-(端末1) $ roscore
-(端末2) $ rosrun ypspur_ros ypspur_ros param_file:=/home/student1/researches/programs/platform/yp-robot-params/robot-params/***.param port:=/dev/serial/by-id/usb-T-frog_project_T-frog_Driver-if00
-(端末3) $ rosrun urg_node urg_node _serial_port:=/dev/serial/by-id/usb-Hokuyo_Data_Flex_for_USB_URG-Series_USB_Driver-if00
-(端末4) $ rosrun coins_jikken mid_assignment1
-
-(補足)
-***.paramは beego.param or speego.param or M1.param. 使用しているロボットによって異なる。
-                </pre
-        >
-      </div>
 
       <h2>中間課題2</h2>
-      <p>総合B棟1028室前の柱のまわりを、柱に沿って走行する</p>
+      <p>SB1028前の柱のまわりを、柱に沿って走行する</p>
       <!-- <img src="common/img/intermediate-task-2.jpg" style="margin: 5px 20px;" /> -->
       <div class="figure">
-        <img src="common/img/intermediate-task-2.jpg" />SB10階の柱
+        <img src="common/img/intermediate-task-2.jpg" />図2　SB棟10階の柱
       </div>
       <ul>
         <li>
-          スタート位置と初期角度はTAが指定する。ただし、初期角度は柱の面に向かって±45度の範囲とする。
+          スタート位置と初期角度はTAが指定する。ただし、初期角度は柱の面に向かって±45度の範囲とする
         </li>
       </ul>
 
-      <div class="source_code">
-        <pre>
-(端末1) $ roscore
-(端末2) $ rosrun ypspur_ros ypspur_ros param_file:=/home/student1/researches/programs/platform/yp-robot-params/robot-params/***.param port:=/dev/serial/by-id/usb-T-frog_project_T-frog_Driver-if00
-(端末3) $ rosrun urg_node urg_node _serial_port:=/dev/serial/by-id/usb-Hokuyo_Data_Flex_for_USB_URG-Series_USB_Driver-if00
-(端末4) $ rosrun coins_jikken mid_assignment2
-
-(補足)
-***.paramは beego.param or speego.param or M1.param. 使用しているロボットによって異なる。
-                </pre
-        >
-      </div>
-
-      <h2>中間課題1,2ができたら</h2>
+      <h2>中間課題1・2ができたら</h2>
       <p>課題ごとに、TAに見てもらってください。</p>
     </div>
 
