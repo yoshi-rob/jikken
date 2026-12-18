@@ -1,108 +1,46 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" lang="ja-JP" xml:lang="ja-JP">
+<!doctype html>
+<html lang="ja">
   <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>移動ロボットの行動プログラミング</title>
-    <base href="../" />
-    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
-    <meta http-equiv="content-style-type" content="text/css" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0"
-    />
-    <link
-      rel="stylesheet"
-      type="text/css"
-      href="common/HATstyle.css"
-      charset="UTF-8"
-    />
-    <link
-      rel="stylesheet"
-      type="text/css"
-      href="2026/HATJikkenStyle.css"
-      charset="UTF-8"
-    />
-    <link rel="icon" href="data:," />
-</head>
-
+    <link rel="stylesheet" href="../common/HATstyle.css">
+    <link rel="stylesheet" href="HATJikkenStyle.css">
+    <link rel="icon" href="data:,">
+  </head>
   <body>
-    <!--
-<div id="header">
-	<a href="top/top.html"><img src="common/figure/theme.png"  alt="About" /></a>
-	<ul>
-		<li><a href="2026/index.html">2019</a></li>	
-		<li><a href="http://www.roboken.esys.tsukuba.ac.jp/">知能ロボット研究室</a></li>
-	</ul>
-</div>
--->
-
-    <div id="outline">
+    <main id="outline">
       <p>2026年度 情報科学類 ソフトウェアサイエンス実験B</p>
       <h1>移動ロボットの行動プログラミング</h1>
-
-      <div class="warnbox">
-        <p>
-          2026年度のこの授業は総合研究棟B（SB棟）10階で実機を用いた演習を行います。（実験担当：萬、大矢）
-        </p>
-      </div>
-      <hr />
+      <div class="warnbox"><p>2026年度のこの授業は総合研究棟B（SB棟）10階で実機を用いた演習を行います。（実験担当：萬、大矢）</p></div>
+      <hr>
 
       <h2>お知らせ</h2>
-      <p>
-        初回授業は授業の進め方やロボットの使用方法についてのガイダンスを行います。
-        集合場所はSB1001（SB棟10階）です。
-      </p>
+      <p>初回授業は授業の進め方やロボットの使用方法についてのガイダンスを行います。集合場所はSB1001（SB棟10階）です。</p>
 
-      <!--<p>知能ロボット研究室の説明会が、10/17(木)および10/24(木)18:15から3L302-1号室で行われます。</br>
-<p>10/18(金)は、月曜授業のため、実験はありません。</b>-->
-      <!--<a href="http://www.roboken.esys.tsukuba.ac.jp/event/Orientation/2019/"><span class="warn">詳細はこちら</span></a></p>-->
-       
-        <!--<p><b>その他資料置き場</b>に「測域センサデータの可視化」を追加しました。
-        <a href="2016/urg-plotter.html"><span class="warn">詳細はこちら</span></a></p>
-　　　　<p><b>講義資料 第3回ページ</b>に「scip2awdコマンドを利用したプログラムのコンパイルエラー対策」を追記しました。</br>
-        <a href="2016/task-3.html"><span class="warn">詳細はこちら</span></a></p>
-        -->
       <h2>教室</h2>
       <p>SB1001、知能ロボット研究室（SB1028）前ギャラリースペース</p>
 
       <h2>はじめに</h2>
-      <h3>実験の目的</h3>
-      <p>
-        最近、二足歩行ロボット、癒し系ロボット、ネタロボットなど、多くのロボットが登場しています。しかし、これらロボットには人間と協調して動作するような、複雑な行動のためのアルゴリズムは未だ実装されていません。
-      </p>
-      <p>
-        この実験ではロボットの移動制御プログラムを実際に作成し、そのプログラム開発の体験を目的としています。
-      </p>
 
-      <p>
-        ロボットの制御は難しそうに思えるかもしれませんが、知能ロボット研究室で開発したロボットプラットフォーム「山彦」とロボットの制御プラットフォームを使うと、比較的簡単にロボットの動作をプログラミングできます。それでは、頑張っていきましょう。
-      </p>
+      <h3>実験の目的</h3>
+      <p>最近、二足歩行ロボット、癒し系ロボット、ネタロボットなど、多くのロボットが登場しています。しかし、これらロボットには人間と協調して動作するような、複雑な行動のためのアルゴリズムは未だ実装されていません。</p>
+      <p>この実験ではロボットの移動制御プログラムを実際に作成し、そのプログラム開発の体験を目的としています。</p>
+      <p>ロボットの制御は難しそうに思えるかもしれませんが、知能ロボット研究室で開発したロボットプラットフォーム「山彦」とロボットの制御プラットフォームを使うと、比較的簡単にロボットの動作をプログラミングできます。それでは、頑張っていきましょう。</p>
 
       <h3>課題の提出について</h3>
       <ul>
-        <li>
-          <a href="2026/about_report.html"
-            >課題の提出方法の詳細はこちらのページから確認してください</a
-          >
-        </li>
-        <!--<li><a href="2026/logging.html">ロボット軌跡の保存</a></li>-->
+        <li><a href="about_report.html">課題の提出方法の詳細はこちらのページから確認してください</a></li>
       </ul>
 
       <h3>ガイダンス資料</h3>
-      <p>
-        初回講義での説明に使用した資料になります。<br>
-        各課題の流れ、実験やレポート作成を行う上でのポイントなどが記載されているので参考にしてください。<br>
-      </p>
+      <p>初回講義での説明に使用した資料になります。<br>各課題の流れ、実験やレポート作成を行う上でのポイントなどが記載されているので参考にしてください。</p>
       <ul>
-        <li><a href="2026/0_実験ガイダンス_2026.pdf"> ガイダンス資料 </a></li>
+        <li><a href="0_実験ガイダンス_2026.pdf">ガイダンス資料</a></li>
       </ul>
 
       <h2>講義と演習</h2>
-      <p>
-        最初の一コマ分で説明し、後の一コマ分で実習を行う形で進行します。<br />
-        説明はSB1001、実習はSB棟10階のフロアで実施します。<br />
-        資料とサンプルコードはTeamsで配布します。
-      </p>
+      <p>最初の一コマ分で説明し、後の一コマ分で実習を行う形で進行します。<br>説明はSB1001、実習はSB棟10階のフロアで実施します。<br>資料とサンプルコードはTeamsで配布します。</p>
       <ul>
         <li>ロボットの使い方</li>
         <li>ROSプログラミング</li>
@@ -114,94 +52,43 @@
 
       <h2>中間課題</h2>
       <ul>
-        <li><a href="2026/intermediate-task.html">中間課題1・2</a></li>
+        <li><a href="intermediate-task.html">中間課題1・2</a></li>
       </ul>
 
       <h2>最終課題</h2>
-
-	  <!-- シミュレーションにも対応した資料だが、おそらく今後必要ない -->
-      <!-- <ul>
-        <li>シミュレータを用いて</li>
-        <ul>
-          <li><a href="2026/final-gazebo.html">最終課題(オンライン)</a></li>
-        </ul>
-        <br />
-        <li>実機を用いて</li>
-        <p>TAが以下の最終課題を一つ割り当てます。</p>
-        <ul>
-          <li><a href="2026/final-1.html">最終課題1</a></li>
-          <li><a href="2026/final-2.html">最終課題2</a></li>
-          <li><a href="2026/final-3.html">最終課題3</a></li>
-          <li><a href="2026/final-4.html">最終課題4</a></li>
-          <li><a href="2026/final-5.html">最終課題5</a></li>
-          <li><a href="2026/final-6.html">最終課題6</a></li>
-          <li><a href="2026/final-7.html">最終課題7</a></li>
-          <li><a href="2026/final-8.html">最終課題8</a></li>
-          <li><a href="2026/final-9.html">最終課題9</a></li>
-          <li><a href="2026/final-10.html">最終課題10</a></li>
-        </ul>
-      </ul> -->
-
-	  <p>TAが以下の最終課題を一つ割り当てます。</p>
-	  <ul>
-		<li><a href="2026/final-1.html">最終課題1 不審物を発見せよ</a></li>
-		<li><a href="2026/final-2.html">最終課題2 カルガモ</a></li>
-		<li><a href="2026/final-3.html">最終課題3 ここはどこ？</a></li>
-		<li><a href="2026/final-4.html">最終課題4 Hansel und Gretel</a></li>
-		<li><a href="2026/final-5.html">最終課題5 警備員</a></li>
-		<li><a href="2026/final-6.html">最終課題6 車庫入れしよう</a></li>
-		<li><a href="2026/final-7.html">最終課題7 部屋に帰ろう</a></li>
-		<li><a href="2026/final-8.html">最終課題8 S字を進もう</a></li>
-		<li><a href="2026/final-9.html">最終課題9 ポールを数えよう</a></li>
-		<li><a href="2026/final-10.html">最終課題10 車庫から車庫に移動しよう</a></li>
-	  </ul>
-      <h2>挑戦課題</h2>
-      <p>
-        最終課題を終了した人は、自らが設定する挑戦的な課題に取り組んでもらいます。
-      </p>
+      <p>TAが以下の最終課題を一つ割り当てます。</p>
       <ul>
-        <li><a href="2026/challenge.html">挑戦課題</a></li>
+        <li><a href="final-1.html">最終課題1 不審物を発見せよ</a></li>
+        <li><a href="final-2.html">最終課題2 カルガモ</a></li>
+        <li><a href="final-3.html">最終課題3 ここはどこ？</a></li>
+        <li><a href="final-4.html">最終課題4 Hansel und Gretel</a></li>
+        <li><a href="final-5.html">最終課題5 警備員</a></li>
+        <li><a href="final-6.html">最終課題6 車庫入れしよう</a></li>
+        <li><a href="final-7.html">最終課題7 部屋に帰ろう</a></li>
+        <li><a href="final-8.html">最終課題8 S字を進もう</a></li>
+        <li><a href="final-9.html">最終課題9 ポールを数えよう</a></li>
+        <li><a href="final-10.html">最終課題10 車庫から車庫に移動しよう</a></li>
+      </ul>
+
+      <h2>挑戦課題</h2>
+      <p>最終課題を終了した人は、自らが設定する挑戦的な課題に取り組んでもらいます。</p>
+      <ul>
+        <li><a href="challenge.html">挑戦課題</a></li>
       </ul>
 
       <h2>その他の資料置き場</h2>
       <ul>
-        <li>
-          <a href="common/document/robot_hardware.pdf">
-            山彦ロボットについて
-          </a>
-        </li>
-        <li>
-          <a href="common/document/sokuiki_sensor.pdf"> 測域センサについて </a>
-        </li>
-        <li>
-          <a href="common/document/odometry_and_coordinate.pdf">
-            座標系について
-          </a>
-        </li>
+        <li><a href="../common/document/robot_hardware.pdf">山彦ロボットについて</a></li>
+        <li><a href="../common/document/sokuiki_sensor.pdf">測域センサについて</a></li>
+        <li><a href="../common/document/odometry_and_coordinate.pdf">座標系について</a></li>
       </ul>
-
       <p>質問や疑問はTAまで。</p>
 
       <h2>リンク</h2>
       <ul>
-        <li>
-          <a href="http://www.roboken.iit.tsukuba.ac.jp/"
-            >知能ロボット研究室のページ</a
-          >
-        </li>
-        <li>
-          <a href="http://www.coins.tsukuba.ac.jp/">情報科学類のページ</a>
-        </li>
+        <li><a href="http://www.roboken.iit.tsukuba.ac.jp/">知能ロボット研究室のページ</a></li>
+        <li><a href="http://www.coins.tsukuba.ac.jp/">情報科学類のページ</a></li>
       </ul>
-    </div>
-
-    <!--  
-<div id="footer">
-<ul>
-	<li><a href="2026/index.html">2019</a></li>
-	<li><a href="http://www.roboken.esys.tsukuba.ac.jp/">知能ロボット研究室</a></li>
-</ul>
-Copyright &copy 2014 Kohei HATTORI All Rights Reserved.
-</div><!-- /footer -->
+    </main>
   </body>
 </html>
